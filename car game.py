@@ -1,11 +1,12 @@
 car_status=input(str("input status:"))
-while car_status=="on":
-    break
-    print("ready to go ")
+while car_status:
     if car_status =="off":
-        break
         print("car is off")
-    else:
         break
+    elif car_status=="on":
+        print("car is on")
+        break
+    else:
         print ("not applicable ")
+        break
         
