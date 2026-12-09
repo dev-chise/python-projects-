@@ -157,17 +157,27 @@ while i <=5:
 print("done")
 
 b=2
-while b<10:
-    print (b)
-    b=b+1
-   if  b==7:
-        print("done")
-        break
-   else:
-        print("not done")
-        break
+#while b<10: #print out multiple lines of the same number
+#    print (b)
+ #   b=b+1
+ #  if b==7:
+  #      print("done")
+   #     break
+#else:
+ #       print("not done")
+  #      break
 
-
+# for loops
+for item in "python, java c++":
+    print(item)
+for names in ["john", "mary", "susan"]:
+    print(names)
+for numbers in range(10):
+    print(numbers)
+for num in range (5,10):
+    print(" yhey are " + str(num))
+for nums in range(5,10,2):
+    print(nums)
 
 
 
