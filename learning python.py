@@ -179,6 +179,10 @@ for num in range (5,10):
 for nums in range(5,10,2):
     print(nums)
 
+#nested loops 
+for x in range (4):
+    for y in range(3):
+        print(f"({x},{y})")
 
 
 
