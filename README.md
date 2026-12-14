@@ -191,6 +191,6 @@ Walking this road too? Got advice for a rookie? Reach out.
 
 ### *The code doesn't care how you feel. Write it anyway.*
 
-**Day 1 starts now. 🔥**
+**🔥**
 
 </div>
