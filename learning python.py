@@ -194,6 +194,11 @@ print(names[0:2]) # prints out the first two items in the list
 names[0]='jane' # changes the first item in the list to jane
 print(names[0])
 
+big=[
+    [1,3,4],
+    [5,6,7]
+]
+print('this is equal to :'+ str(int(big[0][1]))) # prints out the second item in the first list
 
 
 
