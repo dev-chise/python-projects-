@@ -1,8 +1,9 @@
+
 # 🐍 THE PYTHON FORGE
 
 > *"A programmer is made by what he builds, not by what he reads."*
 
-<img width="480" height="270" alt="Work Hard See Me GIF by domibacskai" src="https://github.com/user-attachments/assets/2bc9fe2e-514a-420a-9222-63c569405bf0" />
+<img width="190" height="150" alt="Work Hard See Me GIF by domibacskai" src="https://github.com/user-attachments/assets/2bc9fe2e-514a-420a-9222-63c569405bf0" /> 
 
 
 **One man. One language. One relentless climb from `print("Hello, World!")` to real, working software.**
@@ -38,31 +39,31 @@ No shortcuts. No tutorial-hell loops. Learn it, then build it, then break it, th
 ## 🗺️ THE ROADMAP
 
 ### 🪵 Phase 1: Boot Camp (Weeks 1–4): *The Fundamentals*
-- [ ] Variables, data types, and operators
-- [ ] Strings and f-strings
-- [ ] Conditionals (`if / elif / else`)
-- [ ] Loops (`for`, `while`)
-- [ ] Lists, tuples, dictionaries, sets
-- [ ] Functions and scope
-- [ ] Reading and writing files
-- [ ] Error handling (`try / except`)
+- Variables, data types, and operators
+- Strings and f-strings
+- Conditionals (`if / elif / else`)
+- Loops (`for`, `while`)
+- Lists, tuples, dictionaries, sets
+- Functions and scope
+- Reading and writing files
+- Error handling (`try / except`)
 
 ### 🪓 Phase 2: Forging Skills (Weeks 5–8): *Level Up*
-- [ ] Modules and packages
-- [ ] Virtual environments (`venv`) and `pip`
-- [ ] Object-oriented programming (classes, inheritance)
-- [ ] List comprehensions and generators
-- [ ] Working with JSON and CSV
-- [ ] Git and GitHub like a pro
-- [ ] Writing clean, readable code (PEP 8)
+- Modules and packages
+- Virtual environments (`venv`) and `pip`
+- Object-oriented programming (classes, inheritance)
+- List comprehensions and generators
+- Working with JSON and CSV
+- Git and GitHub like a pro
+- Writing clean, readable code (PEP 8)
 
 ### ⚒️ Phase 3: The Arsenal (Weeks 9–12): *Real-World Tools*
-- [ ] APIs with `requests`
-- [ ] Web scraping (`BeautifulSoup`)
-- [ ] Data wrangling (`pandas`)
-- [ ] Testing with `pytest`
-- [ ] Databases (SQLite, then PostgreSQL)
-- [ ] Command-line tools (`argparse`)
+- APIs with `requests`
+- Web scraping (`BeautifulSoup`)
+- Data wrangling (`pandas`)
+- Testing with `pytest`
+- Databases (SQLite, then PostgreSQL)
+- Command-line tools (`argparse`)
 
 ### 🏰 Phase 4: Building Empires (Month 4+): *Specialize*
 Pick a path and go deep:
@@ -79,16 +80,16 @@ Every project gets logged here. Status: ⬜ Planned · 🟨 In Progress · ✅ C
 
 | # | Project | Skills Used | Status |
 |---|---------|-------------|--------|
-| 1 | Number Guessing Game | loops, conditionals, `random` | ⬜ |
-| 2 | Command-Line Calculator | functions, error handling | ⬜ |
-| 3 | To-Do List Manager | lists, file I/O, JSON | ⬜ |
-| 4 | Password Generator | `random`, `string`, CLI args | ⬜ |
-| 5 | Expense Tracker | OOP, CSV, data summaries | ⬜ |
-| 6 | Weather App | APIs, `requests`, JSON | ⬜ |
-| 7 | Web Scraper | `BeautifulSoup`, data cleaning | ⬜ |
-| 8 | File Organizer Bot | `os`, `pathlib`, automation | ⬜ |
-| 9 | Personal Budget Dashboard | `pandas`, Matplotlib | ⬜ |
-| 10 | Full Web App (Capstone) | Flask/FastAPI, database, deployment | ⬜ |
+| 1 | Number Guessing Game | loops, conditionals, `random` 
+| 2 | Command-Line Calculator | functions, error handling 
+| 3 | To-Do List Manager | lists, file I/O, JSON 
+| 4 | Password Generator | `random`, `string`, CLI args 
+| 5 | Expense Tracker | OOP, CSV, data summaries 
+| 6 | Weather App | APIs, `requests`, JSON 
+| 7 | Web Scraper | `BeautifulSoup`, data cleaning 
+| 8 | File Organizer Bot | `os`, `pathlib`, automation 
+| 9 | Personal Budget Dashboard | `pandas`, Matplotlib 
+| 10 | Full Web App (Capstone) | Flask/FastAPI, database, deployment 
 
 ---
 
@@ -140,12 +141,10 @@ python projects/01-number-guessing-game/main.py
 | Week | Focus | Hours | Win of the Week |
 |------|-------|-------|-----------------|
 | 1 | Basics | 0 | *(fill in)* |
-| 2 | Loops & Functions | 0 | *(fill in)* |
-| 3 | Data Structures | 0 | *(fill in)* |
-| 4 | First Real Project | 0 | *(fill in)* |
+| 2 | Loops & Functions | 0 |
+| 3 | Data Structures | 0 |
+| 4 | First Real Project | 0 |
 
-**🔥 Current streak:** `0 days`
-**🏆 Longest streak:** `0 days`
 
 ---
 
