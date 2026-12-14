@@ -1,6 +1,9 @@
 # 🐍 THE PYTHON FORGE
 
-> *"A man is made by what he builds, not by what he reads."*
+> *"A programmer is made by what he builds, not by what he reads."*
+
+<img width="480" height="270" alt="Work Hard See Me GIF by domibacskai" src="https://github.com/user-attachments/assets/2bc9fe2e-514a-420a-9222-63c569405bf0" />
+
 
 **One man. One language. One relentless climb from `print("Hello, World!")` to real, working software.**
 
