@@ -185,7 +185,14 @@ for x in range (4):
         print(f"({x},{y})")
 
 
+# lists 
+names= ['john', 'mary', 'susan']
 
+print(names[0] )
+print(names[-1]) # prints out the last item in the list
+print(names[0:2]) # prints out the first two items in the list
+names[0]='jane' # changes the first item in the list to jane
+print(names[0])
 
 
 
